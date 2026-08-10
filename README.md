@@ -1,49 +1,52 @@
 # 👋 Hi, I'm Real_Dhagax 🦁
 
-💻 Software Engineering Student  
-🌱 Learning React  
-🚀 Building Real-World Web Projects  
-🧠 Learning by Building, Debugging & Improving
+### 💻 Software Engineering Student | Frontend Developer | Future Full-Stack Developer
+
+I'm a Software Engineering student passionate about building modern, responsive, and user-friendly web applications.
+
+I enjoy learning by building real-world projects, solving problems, debugging code, and continuously improving my development skills.
 
 ---
 
-## 🧑‍💻 About Me
+## 🚀 About Me
 
-I am a Software Engineering student passionate about Web Development
-and building practical, real-world applications.
-
-I have completed my learning journey through HTML, CSS, JavaScript,
-and Tailwind CSS, and I am currently learning React to take my
-frontend development skills to the next level.
-
-I enjoy solving problems through code, debugging my mistakes,
-and turning ideas into working projects.
+- 🎓 Software Engineering Student
+- 💻 Focused on Web Development
+- ⚛️ Currently learning React
+- 🌱 Interested in building real-world applications
+- 🧠 Learning through projects, practice, and problem-solving
+- 🎯 Goal: Become a Professional Full-Stack Developer
 
 ---
 
-## 🚀 Currently Learning
+## 📚 Learning Journey
 
-- ⚛️ React
-- 🧩 React Components
-- 🎣 React Hooks
-- 🔄 State & Props
-- 🌐 Working with APIs
-- 🛠️ Building modern frontend applications
+### ✅ Completed
 
----
-
-## ✅ Completed
-
-- HTML
-- CSS
+- HTML5
+- CSS3
 - JavaScript
-- Tailwind CSS
 - DOM Manipulation
-- DOM Events
+- DOM Events & Event Handling
 - APIs & Fetch
 - Local Storage
 - Responsive Web Design
+- Tailwind CSS
 - Git & GitHub
+
+### 🔥 Currently Learning
+
+- React
+- React Components
+- JSX
+- Props
+- State & Hooks
+- React Router
+- Building Modern React Applications
+
+### 🎯 Next Goal
+
+`React → Backend Development → Databases → Full-Stack Development`
 
 ---
 
@@ -57,89 +60,71 @@ HTML • CSS • JavaScript • Tailwind CSS • React
 
 Git • GitHub • VS Code • Chrome DevTools
 
+### Currently Exploring
+
+React • APIs • Modern Frontend Development
+
 ---
 
 ## 🚀 Projects
 
-Here are some of the projects I have built during my learning journey:
+Here are some projects I've built while learning:
 
-### 🌐 All-Language Translator
+### 🌍 All-Language Translator
 
-A translator project that allows users to translate
-text between different languages using an API.
+A translation web application that allows users to translate text between different languages using an API.
 
-### 🎵 Music Player Video
+**Technologies:** HTML • CSS • JavaScript • API
 
-A web-based music and video player project built
-to practice JavaScript and dynamic content.
+---
 
-### 🧭 Responsive Navigation Bar
+### 🎵 Music Player
+
+A responsive music player built with JavaScript with dynamic controls and interactive functionality.
+
+**Technologies:** HTML • CSS • JavaScript
+
+---
+
+### 📱 Responsive Navigation Bar
 
 A responsive navigation system with:
 
-Home • About • Projects • Contact • Login
+`Home | About | Projects | Contact | Login`
 
-Built to practice responsive design and interactive navigation.
+Built to practice responsive layouts and interactive navigation.
 
-### 📝 Todo List
-
-A JavaScript Todo List application using DOM manipulation
-and Local Storage to keep tasks after refreshing the page.
-
-### 📰 Simple Blog
-
-A dynamic blog application where users can create posts
-and manage content using JavaScript and Local Storage.
-
-### 🎥 YouTube Search Project
-
-An API-based project that allows users to search for
-YouTube videos and interact with dynamic search results.
-
-### 🏋️ GYM Website
-
-A responsive website project built with HTML and CSS.
-
-### 🧘 Yoga Website
-
-A responsive website created to improve my
-frontend development and responsive design skills.
+**Technologies:** HTML • CSS • JavaScript
 
 ---
 
-## 🎯 My Goal
+### 📝 To-Do List
 
-My goal is to become a skilled Full-Stack Developer
-capable of building useful, reliable and real-world applications.
+A JavaScript application that allows users to create, complete, delete, and save tasks using Local Storage.
 
-### My Roadmap
-
-HTML → CSS → JavaScript → Tailwind CSS → React
-→ Backend → Database → Full-Stack 🚀
+**Technologies:** HTML • CSS • JavaScript • Local Storage
 
 ---
 
-## 🧠 My Learning Philosophy
+### ▶️ YouTube Search & Downloader
 
-> Learn → Build → Break → Debug → Understand → Improve → Repeat.
+A YouTube search project that uses an API to dynamically display video results.
 
-Every bug is a lesson.
-Every project is an opportunity to become better.
+Users can search for videos and interact with selected videos through a video modal.
 
----
-
-## 📈 My Journey
-
-I am continuously improving my programming skills
-through projects, challenges, debugging and consistent learning.
-
-The journey is still going.
+**Technologies:** HTML • CSS • JavaScript • API
 
 ---
 
-## 🤝 Let's Connect
+## 📈 My Development Goal
 
-I'm always interested in learning, building projects,
-and connecting with other developers.
-
-⭐ Thanks for visiting my profile!
+```text
+Frontend Development
+        ↓
+      React
+        ↓
+Backend Development
+        ↓
+    Databases
+        ↓
+ Full-Stack Developer 🚀
